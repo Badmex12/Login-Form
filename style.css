@@ -1,0 +1,164 @@
+/*UNIVERSAL SELECTOR */
+*{
+    box-sizing: border-box;
+}
+
+/*BODY SECTION */
+body{
+    margin: 0;
+    background-color:#f3f4f6;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* FORM SECTION */
+.login-form{
+    background-color: white;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 30px 50px;
+    border-radius: 20px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+   
+}
+
+.logo-container{
+    display: flex;
+    justify-content: center;
+}
+
+.logo{
+    background-color: #1e3a8a;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    font-size: 20px;
+    width:30px;
+    padding: 2px 0;
+    border-radius: 15px;
+}
+
+form h2{
+    text-align: center;
+    font-weight: bolder;
+    margin-top: 0;
+    
+}
+
+form p{
+    color: #697380;
+    text-align: center;
+    font-size: 14px;
+}
+
+label{
+    display: block;
+    color: #697380;
+    margin-top: 25px ;
+    margin-bottom: 15px;
+    font-weight: bold;
+    
+    
+}
+
+.input-box{
+    display: block;
+    width: 260px;
+    padding: 10px 15px;
+    border-color: #697380;
+    border-radius: 20px;
+    border-style: solid;
+    margin-bottom: 10px;
+    transition: 0.3s;
+       
+}
+
+.input-box:hover{
+    box-shadow:  0 0 5px rgba(37, 99, 235, 0.4);
+}
+
+.input-box:focus{
+    border-color: #0c225c;
+    outline: none;
+    box-shadow:  0 0 4px rgba(37, 99, 235, 0.4);
+}
+
+.input-box::placeholder{
+    color: #9ba3ac;
+    
+}
+
+.forget-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+
+
+
+.checkbox{
+     display: inline-block;
+     margin-top: 20px;
+     
+}
+
+.tick{
+    display: inline-block;
+    color: #697380;
+    font-size: 14px;
+    
+}
+
+.forget-container a{
+    display: inline-block;
+    margin-top: 10px;
+    color: #1e3a8a;
+    text-decoration: none;
+    font-size: 14px;
+}
+.forget-container a:hover{
+    opacity: 0.6;
+}
+
+.submit-button{
+    display: block;
+    background-color: #1e3a8a;
+    color: white;
+    border-radius:20px;
+    padding: 10px 15px;
+    font-weight: bold;
+    width: 260px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    border: none;
+    cursor: pointer;
+    transition: 1s;
+}
+
+.submit-button:hover{
+    background-color: #0c225c;
+    transform: translateY(-5px);
+    
+}
+
+.new-account{
+    display: inline-block;
+    text-align: left;
+}
+
+.sign-link{
+    color: #1e3a8a;
+    display: inline-block;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.sign-link:hover{
+    opacity: 0.6;
+}
+
+
+
